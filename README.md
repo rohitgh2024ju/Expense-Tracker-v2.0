@@ -1,8 +1,3 @@
-Alright, Captain — here’s a clean, professional README.md formatted exactly like devs post on GitHub.
-
-You can copy-paste this directly into a file named:
-
-README.md
 
 📌 Expense Tracker v2.0
 
